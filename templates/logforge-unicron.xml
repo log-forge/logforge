@@ -7,7 +7,6 @@
   <Shell>bash</Shell>
   <Privileged>false</Privileged>
 
-  <Icon>https://www.logforge.dev/assets/logforge-Icon-transparent-512x512.png</Icon>
   <WebUI>https://[IP]:[PORT:443]/unicron</WebUI>
   <Overview>All in one UI, for Docker. Real-time logs, Interactive terminals, Custom alerts/notifications/Automations, File system access.</Overview>
   <Support>https://github.com/log-forge/logforge/discussions</Support>
